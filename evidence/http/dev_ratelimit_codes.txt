@@ -1,0 +1,18 @@
+=== RATE LIMIT (DEV) ===
+Timestamp: pt. 08.08.2025 20:01:49,83
+Note: DEV uses MonitorMode=true (no 429 expected)
+400
+400
+400
+400
+400
+400
+400
+429
+429
+429
+429
+429
+429
+429
+400

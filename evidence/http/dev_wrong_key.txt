@@ -1,0 +1,12 @@
+=== AUTH (DEV): Wrong API key ===
+Timestamp: pt. 08.08.2025 20:01:52,71
+HTTP/1.1 401 Unauthorized
+Content-Length: 0
+Date: Fri, 08 Aug 2025 18:01:52 GMT
+Server: Kestrel
+X-Rate-Limit-Limit: 1m
+X-Rate-Limit-Remaining: 5
+X-Rate-Limit-Reset: 2025-08-08T18:02:50.3485177Z
+X-Correlation-ID: b2183b40-d0e4-4f91-97e9-20fba46fba85
+
+Expected: 401 Unauthorized

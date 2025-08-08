@@ -1,0 +1,19 @@
+=== VALIDATION (DEV): Non-digits in CardNumber ===
+Timestamp: pt. 08.08.2025 20:01:48,71
+HTTP/1.1 400 Bad Request
+Content-Type: application/json; charset=utf-8
+Date: Fri, 08 Aug 2025 18:01:48 GMT
+Server: Kestrel
+Transfer-Encoding: chunked
+X-Content-Type-Options: nosniff
+X-Frame-Options: DENY
+X-XSS-Protection: 1; mode=block
+Strict-Transport-Security: max-age=31536000; includeSubDomains
+Referrer-Policy: no-referrer
+Permissions-Policy: geolocation=(), microphone=()
+X-Rate-Limit-Limit: 1m
+X-Rate-Limit-Remaining: 7
+X-Rate-Limit-Reset: 2025-08-08T18:01:50.3366372Z
+X-Correlation-ID: 26bfd74f-7abc-4d8d-9037-f6a1e0c85d9f
+
+{"title":"One or more validation errors occurred.","status":400,"detail":"See errors property for details.","instance":"/api/v1/Card","errors":{"UserId":["UserId must be alphanumeric."]},"traceId":"0HNEMKD16155O:00000001"}Expected (DEV): may pass model binding (DEV only requires NotEmpty)

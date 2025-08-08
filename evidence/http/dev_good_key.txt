@@ -1,0 +1,20 @@
+=== AUTH (DEV): Correct API key ===
+Timestamp: pt. 08.08.2025 20:01:52,71
+HTTP/1.1 200 OK
+Content-Type: application/json; charset=utf-8
+Date: Fri, 08 Aug 2025 18:01:52 GMT
+Server: Kestrel
+Transfer-Encoding: chunked
+X-Content-Type-Options: nosniff
+X-Frame-Options: DENY
+X-XSS-Protection: 1; mode=block
+Strict-Transport-Security: max-age=31536000; includeSubDomains
+Referrer-Policy: no-referrer
+Permissions-Policy: geolocation=(), microphone=()
+api-supported-versions: 1.0
+X-Rate-Limit-Limit: 1m
+X-Rate-Limit-Remaining: 4
+X-Rate-Limit-Reset: 2025-08-08T18:02:50.3485177Z
+X-Correlation-ID: 6dd69e70-be19-4737-b187-4efee1d9ebae
+
+["ACTION3","ACTION4","ACTION7","ACTION8","ACTION9","ACTION10","ACTION12","ACTION13"]Expected: 200/404/400 depending on data

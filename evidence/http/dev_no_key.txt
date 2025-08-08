@@ -1,0 +1,12 @@
+=== AUTH (DEV): No API key ===
+Timestamp: pt. 08.08.2025 20:01:52,71
+HTTP/1.1 401 Unauthorized
+Content-Length: 0
+Date: Fri, 08 Aug 2025 18:01:52 GMT
+Server: Kestrel
+X-Rate-Limit-Limit: 1m
+X-Rate-Limit-Remaining: 6
+X-Rate-Limit-Reset: 2025-08-08T18:02:50.3485177Z
+X-Correlation-ID: e48f1646-775e-401d-aa24-949ca892298c
+
+Expected: 401 Unauthorized (ApiKey middleware)

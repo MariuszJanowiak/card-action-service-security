@@ -1,0 +1,19 @@
+=== VALIDATION (STAGING): Invalid Luhn ===
+Timestamp: pt. 08.08.2025 20:02:21,72
+HTTP/1.1 400 Bad Request
+Content-Type: application/json; charset=utf-8
+Date: Fri, 08 Aug 2025 18:02:20 GMT
+Server: Kestrel
+Transfer-Encoding: chunked
+X-Content-Type-Options: nosniff
+X-Frame-Options: DENY
+X-XSS-Protection: 1; mode=block
+Strict-Transport-Security: max-age=31536000; includeSubDomains
+Referrer-Policy: no-referrer
+Permissions-Policy: geolocation=(), microphone=()
+X-Rate-Limit-Limit: 1m
+X-Rate-Limit-Remaining: 8
+X-Rate-Limit-Reset: 2025-08-08T18:03:21.7868752Z
+X-Correlation-ID: 18f79650-85ef-458d-8467-d5dad6e57a43
+
+{"title":"Bad Request","status":400,"instance":"/api/v1/Card","errors":{"UserId":["UserId must be alphanumeric."],"CardNumber":["CardNumber is invalid (failed Luhn check)."]}}Expected: 400 Bad Request (digits+length+Luhn enforced)
